@@ -1,0 +1,19 @@
+
+{
+  "appId": "com.wowmaps.liteblue",
+  "appName": "WOW Maps",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
+    "AdMob": {
+      "initializeOnIt": true
+    }
+  }
+}
